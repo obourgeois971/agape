@@ -107,7 +107,7 @@ const Mission = () => {
               <div className="relative">
                 <div className="rounded-2xl overflow-hidden shadow-2xl">
                   <img
-                    src="../assets/mother-with-her-child.png"
+                    src="mother-with-her-child.png"
                     alt="Mère avec son enfant"
                     className="w-full h-[500px] object-cover"
                   />

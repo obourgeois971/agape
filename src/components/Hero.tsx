@@ -48,7 +48,7 @@ const Hero = () => {
                         {/* <div className="w-6 h-6 bg-blue-600 rounded-full"></div> */}
 
                         <img
-                          src="../assets/logo-agape.png"
+                          src="logo-agape.png"
                           alt="Logo Agape"
                           className="w-42 h-42"
                         />

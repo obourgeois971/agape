@@ -2,11 +2,11 @@ import React from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import Mission from './components/Mission';
-import Programs from './components/Programs';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import SupportSystems from './components/SupportSystems';
 import EconomicStability from './components/EconomicStability';
+import HealthWellbeing from './components/HealthWellbeing';
 
 function App() {
   return (
@@ -16,7 +16,8 @@ function App() {
       <Mission />
       <SupportSystems />
       <EconomicStability />
-      <Programs />
+      <HealthWellbeing />
+      {/* <Programs /> */}
       <Contact />
       <Footer />
     </div>
